@@ -39,9 +39,9 @@ public class StudentEncapsulationMain {
         s.setAge(age);
         System.out.println("Data's been setted");
         System.out.println("Getting data:");
-        s.getRoll_no();
-        s.getName();
-        s.getAge();
+        Sytem.out.println("Roll No:"+s.getRoll_no());
+        System.out.println("Name:"+s.getName());
+        System.out.println("Age:"+s.getAge());
 
     }
 }
